@@ -7,6 +7,7 @@ import VM from '@scratch/scratch-vm';
 import {prewarmPaperSandbox} from '@scratch/scratch-paint';
 import {injectIntl} from 'react-intl';
 import intlShape from '../lib/intlShape.js';
+import '../css/theme.css';
 
 import ErrorBoundaryHOC from '../lib/error-boundary-hoc.jsx';
 import {

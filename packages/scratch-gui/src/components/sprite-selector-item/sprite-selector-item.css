@@ -25,12 +25,12 @@
 .sprite-selector-item.is-selected {
     box-shadow: 0px 0px 0px 4px $looks-transparent;
     border: 2px solid $looks-secondary;
-    background: $ui-white;
+    background: var(--ui-surface);
 }
 
 .sprite-selector-item:hover {
     border: 2px solid $looks-secondary;
-    background: $ui-white;
+    background: var(--ui-surface);
 }
 
 .sprite-selector-item:hover .sprite-image, .is-selected .sprite-image {

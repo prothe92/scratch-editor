@@ -22,7 +22,7 @@
     border-radius: 2rem;
     border: 1px solid $ui-black-transparent;
     color: $looks-secondary;
-    background: $ui-white;
+    background: var(--ui-surface);
     font-weight: 600;
     font-size: 0.85rem;
     cursor: pointer;

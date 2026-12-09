@@ -45,7 +45,7 @@
 }
 
 .body {
-    background: $ui-white;
+    background: var(--ui-surface);
     padding: 1.5rem 2.25rem;
     text-align: center;
 }

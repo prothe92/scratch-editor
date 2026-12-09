@@ -8,8 +8,24 @@ packages. Use this if you'd like to learn about how the Scratch editor works or 
 
 ## What this fork adds
 
-This fork is a personal build of the Scratch editor that adds a few features on top of upstream. It is
-deployed to GitHub Pages by `.github/workflows/pages.yml`.
+This fork is a personal build of the Scratch editor, rebranded as **Pounce**. It is deployed to GitHub Pages by
+`.github/workflows/pages.yml`.
+
+### Dark mode
+
+A sun/moon button in the menu bar switches the whole editor between light and dark themes. The choice is stored in
+`localStorage` and is applied before the first paint, so reloading does not flash white. With no stored choice the
+editor follows the operating system's color scheme preference.
+
+The themes are driven by CSS custom properties defined in `packages/scratch-gui/src/css/colors.css`, so a single
+`data-theme="dark"` attribute on `<html>` retints every component. Values that scratch-blocks publishes inline are
+overridden in `packages/scratch-gui/src/css/theme.css`.
+
+### Rebrand
+
+The Scratch cat logo, favicon, page titles and menu bar wording are replaced with the Pounce name and paw mark, so
+the deployed build does not use Scratch's trademarks. The name and logo files live in
+`packages/scratch-gui/src/components/menu-bar` and `packages/scratch-gui/static/favicon.ico`.
 
 ### Utilities extension
 

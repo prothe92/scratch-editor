@@ -3,7 +3,7 @@
 @import "../../css/z-index.css";
 
 .context-menu-content {
-	background-color: white;
+	background-color: var(--ui-surface);
 	border-radius: 6px;
 	overflow: hidden;
 	padding: 5px 0px;

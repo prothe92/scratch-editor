@@ -1,0 +1,58 @@
+/*
+ * Global theme rules which cannot be expressed with the shared color tokens,
+ * mostly because they style elements rendered by scratch-blocks rather than
+ * by React.
+ *
+ * The light theme needs no rules here: these all resolve to the light tokens by
+ * default and only change when `data-theme="dark"` is set on <html>.
+ */
+
+:root {
+    color-scheme: light;
+}
+
+html[data-theme="dark"] {
+    color-scheme: dark;
+
+    /*
+     * scratch-blocks publishes its palette colors as inline custom properties
+     * on <html>, so these need `!important` to win over them.
+     */
+    --colour-toolbox: var(--ui-surface) !important;
+    --colour-toolboxText: var(--text-primary) !important;
+    --colour-toolboxHover: #ffffff !important;
+    --colour-toolboxSelected: hsla(0, 0%, 100%, 0.14) !important;
+    --colour-workspace: var(--theme-workspace) !important;
+    --colour-scrollbar: hsla(0, 0%, 100%, 0.22) !important;
+    --colour-scrollbarHover: hsla(0, 0%, 100%, 0.4) !important;
+}
+
+/* Blockly draws its own surfaces as SVG, so they need fills rather than
+   background colors. */
+html[data-theme="dark"] :global(.blocklyMainBackground) {
+    fill: var(--theme-workspace) !important;
+    stroke: none !important;
+}
+
+html[data-theme="dark"] :global(.blocklyFlyoutBackground) {
+    fill: var(--ui-surface) !important;
+}
+
+html[data-theme="dark"] :global(.blocklyToolboxDiv),
+html[data-theme="dark"] :global(.blocklyToolbox) {
+    background-color: var(--ui-surface) !important;
+    border-color: var(--ui-black-transparent) !important;
+}
+
+html[data-theme="dark"] :global(.blocklyScrollbarHandle) {
+    fill: var(--theme-scrollbar) !important;
+}
+
+html[data-theme="dark"] :global(.blocklyScrollbarBackground) {
+    fill: transparent !important;
+}
+
+html[data-theme="dark"] ::selection {
+    background: #855cd6;
+    color: #ffffff;
+}

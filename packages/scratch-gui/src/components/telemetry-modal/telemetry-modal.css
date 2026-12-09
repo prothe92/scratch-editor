@@ -41,7 +41,7 @@ $ui-gray: hsla(0, 0%, 95%, 1);
 }
 
 .body {
-    background: $ui-white;
+    background: var(--ui-surface);
     padding: 1.5rem 2.25rem;
 }
 
@@ -79,7 +79,7 @@ $ui-gray: hsla(0, 0%, 95%, 1);
     width: 1rem;
     height: 1rem;
     appearance: none;
-    background-color: $ui-white;
+    background-color: var(--ui-surface);
     vertical-align: middle;
 }
 
@@ -91,7 +91,7 @@ $ui-gray: hsla(0, 0%, 95%, 1);
 
 .radio-buttons input[type="radio"]:checked {
     transition: all .25s ease;
-    background-color: $ui-white;
+    background-color: var(--ui-surface);
     border: 1px solid $looks-secondary;
 }
 

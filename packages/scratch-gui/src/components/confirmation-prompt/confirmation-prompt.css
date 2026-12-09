@@ -57,7 +57,7 @@
 }
 
 .confirm-button {
-    background: $ui-white;
+    background: var(--ui-surface);
 }
 
 .confirm-button span {

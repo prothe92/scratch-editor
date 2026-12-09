@@ -1,6 +1,51 @@
-$ui-primary: hsla(215, 100%, 95%, 1); /* #E5F0FF */
-$ui-secondary: hsla(215, 75%, 95%, 1); /* #E9F1FC */
-$ui-tertiary: hsla(215, 50%, 90%, 1); /* #D9E3F2 */
+/*
+ * Theme tokens.
+ *
+ * Every value below is exposed as a CSS custom property so the editor can be
+ * rethemed at runtime by setting `data-theme="dark"` on <html>. The `$name`
+ * aliases further down keep the existing stylesheets working unchanged.
+ */
+:root {
+    --ui-primary: hsla(215, 100%, 95%, 1); /* #E5F0FF */
+    --ui-secondary: hsla(215, 75%, 95%, 1); /* #E9F1FC */
+    --ui-tertiary: hsla(215, 50%, 90%, 1); /* #D9E3F2 */
+    --ui-surface: hsla(0, 100%, 100%, 1); /* #FFFFFF */
+    --ui-surface-raised: hsla(0, 0%, 100%, 0.95);
+
+    --ui-black-transparent: hsla(0, 0%, 0%, 0.15);
+    --ui-black-transparent-10: hsla(0, 0%, 0%, 0.10);
+
+    --text-primary: hsla(225, 15%, 40%, 1); /* #575E75 */
+    --text-primary-transparent: hsla(225, 15%, 40%, 0.75);
+
+    --theme-shadow: hsla(0, 0%, 0%, 0.15);
+    --theme-stage-frame: hsla(215, 50%, 87%, 1);
+    --theme-workspace: hsla(0, 100%, 100%, 1);
+    --theme-scrollbar: hsla(225, 15%, 40%, 0.25);
+}
+
+[data-theme="dark"] {
+    --ui-primary: #171824;
+    --ui-secondary: #1f2130;
+    --ui-tertiary: #2a2d3f;
+    --ui-surface: #242636;
+    --ui-surface-raised: #2b2e40;
+
+    --ui-black-transparent: hsla(0, 0%, 100%, 0.14);
+    --ui-black-transparent-10: hsla(0, 0%, 100%, 0.08);
+
+    --text-primary: #e7ebf5;
+    --text-primary-transparent: hsla(220, 30%, 92%, 0.75);
+
+    --theme-shadow: hsla(0, 0%, 0%, 0.55);
+    --theme-stage-frame: #101120;
+    --theme-workspace: #1c1e2b;
+    --theme-scrollbar: hsla(220, 30%, 92%, 0.3);
+}
+
+$ui-primary: var(--ui-primary);
+$ui-secondary: var(--ui-secondary);
+$ui-tertiary: var(--ui-tertiary);
 
 $ui-modal-overlay: hsla(215, 100%, 65%, 0.9); /* 90% transparent version of motion-primary */
 $ui-alert-overlay: hsla(215, 100%, 65%, 0.4); /* 40% transparent version of motion-primary */
@@ -10,8 +55,8 @@ $ui-white-dim: hsla(0, 100%, 100%, 0.75); /* 25% transparent version of ui-white
 $ui-white-transparent: hsla(0, 100%, 100%, 0.25); /* 25% transparent version of ui-white */
 $ui-transparent: hsla(0, 100%, 100%, 0); /* 25% transparent version of ui-white */
 
-$ui-black-transparent: hsla(0, 0%, 0%, 0.15); /* 15% transparent version of black */
-$ui-black-transparent-10: hsla(0, 0%, 0%, 0.10); /* 10% transparent version of black */
+$ui-black-transparent: var(--ui-black-transparent); /* 15% transparent version of black */
+$ui-black-transparent-10: var(--ui-black-transparent-10); /* 10% transparent version of black */
 
 $ui-black: hsla(0, 0%, 0%, 1); /* #000000 */
 
@@ -20,8 +65,8 @@ $ui-green-2: hsla(163, 85%, 40%, 1); /* #0FBD8C */
 
 $ui-orange: hsla(37, 96%, 55%, 1); /* #FAA51D */
 $ui-alert-orange: hsla(32, 100%, 94%, 1); /* #FFF0DF */
-$text-primary: hsla(225, 15%, 40%, 1); /* #575E75 */
-$text-primary-transparent: hsla(225, 15%, 40%, 0.75);
+$text-primary: var(--text-primary); /* #575E75 */
+$text-primary-transparent: var(--text-primary-transparent);
 
 $motion-primary: hsla(215, 100%, 65%, 1); /* #4C97FF */
 $motion-tertiary: hsla(215, 60%, 50%, 1); /* #3373CC */

@@ -30,7 +30,7 @@ body .drag-layer {
 
     padding: 0.25rem;
     border: 2px solid $looks-secondary;
-    background: $ui-white;
+    background: var(--ui-surface);
     border-radius: 0.5rem;
 
     /* Use the same drop shadow as stage dragging */

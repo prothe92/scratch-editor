@@ -15,6 +15,21 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="google" value="notranslate">
     <link rel="shortcut icon" href="static/favicon.ico">
+    <script>
+      // Apply the saved color scheme before the first paint to avoid a white flash.
+      (function () {
+        try {
+          var stored = window.localStorage.getItem('pounce-color-scheme');
+          if (stored !== 'light' && stored !== 'dark') {
+            stored = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ?
+              'dark' : 'light';
+          }
+          if (stored === 'dark') document.documentElement.dataset.theme = 'dark';
+        } catch (e) {
+          // Ignore: private browsing can make localStorage throw.
+        }
+      }());
+    </script>
     <title><%= htmlWebpackPlugin.options.title %></title>
   </head>
   <body>

@@ -20,7 +20,7 @@ body .card-container {
     height: 90%;
     position: absolute;
     top: 5%;
-    background: $ui-white;
+    background: var(--ui-surface);
     border: 1px solid $ui-tertiary;
     width: .75rem;
     z-index: 10;
@@ -178,7 +178,7 @@ body .card-container {
 
 .step-body {
     width: 100%;
-    background: $ui-white;
+    background: var(--ui-surface);
     display: flex;
     flex-direction: column;
     justify-content: center;
@@ -312,7 +312,7 @@ body .card-container {
 }
 
 .active-step-pip {
-    background: $ui-white;
+    background: var(--ui-surface);
     box-shadow: 0px 0px 0px 2px $ui-black-transparent;
 }
 

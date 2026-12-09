@@ -75,7 +75,7 @@ body .monitor-container {
 }
 
 .list-header {
-    background: $ui-white;
+    background: var(--ui-surface);
     border-bottom: 1px solid $ui-black-transparent;
     text-align: center;
     padding: 3px;
@@ -121,7 +121,7 @@ body .monitor-container {
 }
 
 .list-footer {
-    background: $ui-white;
+    background: var(--ui-surface);
     display: flex;
     flex-direction: row;
     justify-content: space-between;

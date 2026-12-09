@@ -116,7 +116,7 @@
 }
 
 .feedback-button {
-    background-color: $ui-white;
+    background-color: var(--ui-surface);
     height: 34px;
 }
 

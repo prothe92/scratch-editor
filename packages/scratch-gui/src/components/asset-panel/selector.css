@@ -89,6 +89,6 @@ $fade-out-distance: 100px;
 
 
 .list-item.placeholder {
-    background: white;
+    background: var(--ui-surface);
     filter: opacity(15%) brightness(0%);
 }

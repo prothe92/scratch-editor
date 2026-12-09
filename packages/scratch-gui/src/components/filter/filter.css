@@ -7,7 +7,7 @@
     align-items: center;
     flex-grow: 1;
 
-    background: $ui-white;
+    background: var(--ui-surface);
     border-radius: 10rem;
     user-select: none;
     height: $library-filter-bar-height;
