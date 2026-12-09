@@ -28,6 +28,7 @@ import FileMenu from './file-menu.jsx';
 import EditMenu from './edit-menu.jsx';
 import ModeMenu from './mode-menu.jsx';
 import AboutMenu from './about-menu.jsx';
+import ShortcutsButton from './shortcuts-button.jsx';
 
 import {openTipsLibrary, openDebugModal} from '../../reducers/modals';
 import {setPlayer} from '../../reducers/mode';
@@ -508,6 +509,10 @@ class MenuBar extends React.Component {
                                 <FormattedMessage {...ariaMessages.debug} />
                             </span>
                         </button>
+                        <ShortcutsButton
+                            className={classNames(styles.menuBarItem, styles.noOffset, styles.hoverable)}
+                            enable
+                        />
                     </div>
                 </div>
 

@@ -6,6 +6,34 @@ Scratch project by pressing "Create" on that website or by visiting <https://scr
 This is a source code repository for the packages that make up the Scratch editor and a few additional support
 packages. Use this if you'd like to learn about how the Scratch editor works or to contribute to its development.
 
+## What this fork adds
+
+This fork is a personal build of the Scratch editor that adds a few features on top of upstream. It is
+deployed to GitHub Pages by `.github/workflows/pages.yml`.
+
+### Utilities extension
+
+A new built-in extension, `utilities`, adds a teal block category for everyday helpers:
+
+- `current [date / time / weekday / month / day / year / hour / minute / second / timestamp]`
+- `random number from [a] to [b]`, `random item from [list]`, `random id`
+- `number of items in [list]`, `item [n] of [list]`, `shuffle [list]`
+- `[text] in [UPPERCASE / lowercase / Title Case]`, `replace [x] with [y] in [text]`
+- `word count of [text]`, `round [number] to [n] decimal places`
+
+The VM implementation lives in `packages/scratch-vm/src/extensions/scratch3_utilities` with unit tests in
+`packages/scratch-vm/test/unit/extension_utilities.js`, and the extension library entry is in
+`packages/scratch-gui/src/lib/libraries/extensions`.
+
+### Keyboard shortcuts sheet
+
+A **Shortcuts** item in the menu bar (or pressing `?` outside a text field) opens a sheet listing the block-area
+and editor-wide shortcuts. The component is in `packages/scratch-gui/src/components/menu-bar/shortcuts-button.jsx`.
+
+## Live build
+
+<https://prothe92.github.io/scratch-editor/>
+
 ## What's in this repository?
 
 The `packages` directory in this repository contains:

@@ -46,6 +46,9 @@ import gdxforInsetIconURL from './gdxfor/gdxfor-small.svg';
 import gdxforConnectionIconURL from './gdxfor/gdxfor-illustration.svg';
 import gdxforConnectionSmallIconURL from './gdxfor/gdxfor-small.svg';
 
+import utilitiesIconURL from './utilities/utilities.svg';
+import utilitiesInsetIconURL from './utilities/utilities-small.svg';
+
 import faceSensingIconURL from './faceSensing/faceSensing.png';
 import faceSensingInsetIconURL from './faceSensing/faceSensing-small.svg';
 
@@ -412,5 +415,25 @@ export default [
             />
         ),
         helpLink: 'https://scratch.mit.edu/wedo'
+    },
+    {
+        name: (
+            <FormattedMessage
+                defaultMessage="Utilities"
+                description="Name for the 'Utilities' extension"
+                id="gui.extension.utilities.name"
+            />
+        ),
+        extensionId: 'utilities',
+        iconURL: utilitiesIconURL,
+        insetIconURL: utilitiesInsetIconURL,
+        description: (
+            <FormattedMessage
+                defaultMessage="Dates, random picks and text tools."
+                description="Description for the 'Utilities' extension"
+                id="gui.extension.utilities.description"
+            />
+        ),
+        featured: true
     }
 ];

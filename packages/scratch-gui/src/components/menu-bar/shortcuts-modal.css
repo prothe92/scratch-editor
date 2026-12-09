@@ -1,0 +1,143 @@
+@import "../../css/colors.css";
+@import "../../css/units.css";
+
+.trigger {
+    display: flex;
+    padding: 0 0.25rem;
+    color: $ui-white;
+    background: none;
+    border: none;
+    font: inherit;
+    align-items: center;
+    align-self: center;
+    height: $menu-bar-height;
+    cursor: pointer;
+    white-space: nowrap;
+}
+
+.trigger:hover,
+.trigger[aria-expanded="true"] {
+    background-color: $ui-black-transparent;
+}
+
+.icon {
+    height: 1.1rem;
+    margin-right: 0.25rem;
+}
+
+.label {
+    font-size: 0.85rem;
+    font-weight: bold;
+}
+
+.backdrop {
+    position: fixed;
+    inset: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 1rem;
+    background-color: rgba(0, 0, 0, 0.45);
+    z-index: 10000;
+}
+
+.panel {
+    box-sizing: border-box;
+    width: 30rem;
+    max-width: 100%;
+    max-height: 100%;
+    overflow-y: auto;
+    padding: 1.25rem 1.5rem 1rem;
+    border-radius: 0.75rem;
+    background-color: $ui-white;
+    color: $text-primary;
+    font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+    box-shadow: 0 0.5rem 2rem rgba(0, 0, 0, 0.3);
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    margin-bottom: 0.5rem;
+}
+
+.title {
+    margin: 0;
+    font-size: 1.1rem;
+    font-weight: bold;
+}
+
+.close {
+    padding: 0.35rem 0.75rem;
+    border: 1px solid rgba(0, 0, 0, 0.15);
+    border-radius: 0.35rem;
+    background: $ui-white;
+    color: inherit;
+    font: inherit;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.close:hover {
+    background-color: $ui-black-transparent;
+}
+
+.heading {
+    margin: 0.75rem 0 0.35rem;
+    font-size: 0.75rem;
+    font-weight: bold;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+    color: #575e75;
+}
+
+.row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    padding: 0.3rem 0;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    font-size: 0.85rem;
+}
+
+.keys {
+    display: flex;
+    gap: 0.25rem;
+    flex-shrink: 0;
+}
+
+.key {
+    display: inline-block;
+    min-width: 1.4rem;
+    padding: 0.1rem 0.4rem;
+    border: 1px solid rgba(0, 0, 0, 0.18);
+    border-bottom-width: 2px;
+    border-radius: 0.3rem;
+    background-color: #f4f5f9;
+    font-family: inherit;
+    font-size: 0.75rem;
+    text-align: center;
+}
+
+.action {
+    text-align: right;
+}
+
+.hint {
+    margin: 0.75rem 0 0;
+    font-size: 0.75rem;
+    color: #575e75;
+}
+
+@media only screen and (max-width: 1024px) {
+    .label {
+        display: none;
+    }
+
+    .icon {
+        margin-right: 0;
+    }
+}
